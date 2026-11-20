@@ -1,0 +1,64 @@
+{
+  "run_at_utc": "2026-11-18T22:43:17.614462+00:00",
+  "platform": "linux",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "passed": 10,
+  "failed": 0,
+  "completed": false,
+  "error": "CalledProcessError: Command '['nginx', '-t', '-c', '/home/user/work/sqli_platform/runtime/integration/nginx.conf']' returned non-zero exit status 1.",
+  "checks": [
+    {
+      "name": "Central startup: real HTTPS with verified certificate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unauthenticated dashboard data rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Owner login creates HttpOnly Secure SameSite session",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No seeded alerts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSRF write without token rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Per-site token provisioned once and not listed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Invalid agent bearer rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Real website login succeeds through gateway",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Ordinary search actually analyzed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Normal login and search produce no alerts",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "observations": [],
+  "model_sha256": "fbf935eb6f7c022ebf7aeb9261c6a98280ed3cf096df1099401e72275230f81c",
+  "scope": "Owned loopback Linux HTTP fixtures with real Nginx, Apache, TLS central and Chromium. Not deployed to Render or an external production website."
+}

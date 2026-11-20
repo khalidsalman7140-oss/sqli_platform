@@ -1,0 +1,76 @@
+{
+  "label": "SQL Injection",
+  "attack_probability": 0.99999986,
+  "predicted_class_confidence": 0.99999986,
+  "threshold": 0.55,
+  "aggregation": "maximum of per-field model scores; not a calibrated request probability",
+  "model_version": "sqli-1.1.0",
+  "algorithm": "CalibratedLinearSVC + context augmentation",
+  "fields_analyzed": 1,
+  "latency_ms": 4.033,
+  "results": [
+    {
+      "field": "text",
+      "label": "SQL Injection",
+      "attack_probability": 0.99999986,
+      "predicted_class_confidence": 0.99999986,
+      "threshold": 0.55,
+      "recognized_feature_count": 33,
+      "warnings": [],
+      "feature_signals": {
+        "toward_attack": [
+          {
+            "feature": "word__1",
+            "linear_contribution": 1.373392
+          },
+          {
+            "feature": "word__or",
+            "linear_contribution": 0.898742
+          },
+          {
+            "feature": "char__' ",
+            "linear_contribution": 0.337598
+          },
+          {
+            "feature": "word__1 1",
+            "linear_contribution": 0.272003
+          },
+          {
+            "feature": "char__ -",
+            "linear_contribution": 0.231773
+          },
+          {
+            "feature": "char__--",
+            "linear_contribution": 0.168399
+          }
+        ],
+        "toward_normal": [
+          {
+            "feature": "char__'1'",
+            "linear_contribution": -0.014799
+          },
+          {
+            "feature": "char__' or ",
+            "linear_contribution": -0.010105
+          },
+          {
+            "feature": "char__'1' ",
+            "linear_contribution": -0.009574
+          },
+          {
+            "feature": "char__ '1'",
+            "linear_contribution": -0.008741
+          }
+        ]
+      },
+      "explanation_method": "Mean linear SVM contributions before per-fold sigmoid calibration; not causal or additive probability attribution.",
+      "descriptive_tags": [
+        "sql_comment",
+        "boolean_expression"
+      ]
+    }
+  ],
+  "warning": "Detection only. A Normal result is not a safety guarantee. Use parameterized queries. Do not submit real passwords, tokens or personal data.",
+  "skipped_fields": [],
+  "input_scope": "JSON string values only; typed numeric/boolean/null values are skipped, not declared safe. Plain text/form values remain model inputs."
+}

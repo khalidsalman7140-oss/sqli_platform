@@ -1,0 +1,14 @@
+text,label,source,normalized,group,split,attack_probability,predicted
+PRINT,1,SQLiV3,print,print,test,0.07038369608501516,0
+update,1,SQLiV3,update,update,test,0.0005019630207927829,0
+desc,1,SQLiV3,desc,desc,test,0.0026191127992830784,0
+"SELECT * FROM Users WHERE Name  = """" or """" = """" AND Pass  = """" or """" = """"",0,SQLiV3,"select * from users where name = """" or """" = """" and pass = """" or """" = """"","select*from users where name=""STR"" or ""STR""=""STR"" and pass=""STR"" or ""STR""=""STR""",test,0.9859092982866166,1
+SELECT FLOOR ( RAND (  ) * ( 10-5+1 ) +5 ) ,0,SQLiV3,select floor ( rand ( ) * ( 10-5+1 ) +5 ),select floor(rand()*(NUM-NUM+NUM)+NUM),test,0.5538962752087092,1
+SELECT CURRENT_TIMESTAMP (  )  + 1,0,SQLiV3,select current_timestamp ( ) + 1,select current_timestamp()+NUM,test,0.88436516565266,1
+SELECT CURTIME (  )  + 1,0,SQLiV3,select curtime ( ) + 1,select curtime()+NUM,test,0.6786514465036223,1
+SELECT SEC_TO_TIME ( 1 ) ,0,SQLiV3,select sec_to_time ( 1 ),select sec_to_time(NUM),test,0.9973502291454882,1
+SELECT taken ( s )  FROM sleep UNION ALL,0,SQLiV3,select taken ( s ) from sleep union all,select taken(s)from sleep union all,test,0.5571132326109357,1
+\'; desc users; --,1,SQLiV2,\'; desc users; --,\';desc users;--,test,0.31463589052038127,0
+"vendeja, 1,",0,SQLiV2,"vendeja, 1,","vendeja,NUM,",test,0.856860279089659,1
+cedo rosa's,0,SQLiV2,cedo rosa's,cedo rosa's,test,0.5848992357993321,1
+coposes+or,0,SQLiV2,coposes+or,coposes+or,test,0.9950599406908363,1

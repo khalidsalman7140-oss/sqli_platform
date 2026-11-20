@@ -1,0 +1,81 @@
+EXTERNAL {
+  "n": 4000,
+  "normal": 2000,
+  "attack": 2000,
+  "accuracy": 0.754,
+  "precision": 0.99609375,
+  "recall": 0.51,
+  "f1": 0.6746031746031746,
+  "false_positive_rate": 0.002,
+  "roc_auc": 0.9406275,
+  "brier": 0.18817869755584893,
+  "tn": 1996,
+  "fp": 4,
+  "fn": 980,
+  "tp": 1020,
+  "dataset": "Superviz25-SQL",
+  "sampling": "Fixed byte-window convenience sample; NOT full dataset or uniform random rows",
+  "per_technique": {
+    "boolean": {
+      "n": 1093,
+      "recall": 0.5946935041171089,
+      "detected": 650
+    },
+    "error": {
+      "n": 132,
+      "recall": 0.15151515151515152,
+      "detected": 20
+    },
+    "inline": {
+      "n": 17,
+      "recall": 0.17647058823529413,
+      "detected": 3
+    },
+    "stacked": {
+      "n": 114,
+      "recall": 0.20175438596491227,
+      "detected": 23
+    },
+    "time": {
+      "n": 457,
+      "recall": 0.4179431072210066,
+      "detected": 191
+    },
+    "union": {
+      "n": 187,
+      "recall": 0.7112299465240641,
+      "detected": 133
+    }
+  },
+  "source_label_noise_warning": true,
+  "evaluation_input_column": "user_inputs",
+  "overlap_removed_before_inference": 590
+}
+STRESS                 name  label  attack_probability  predicted  correct  exact_text_present_in_primary_corpus
+      normal-english      0            0.003371          0        1                                 False
+         normal-name      0            0.000813          0        1                                 False
+        normal-email      0            0.000317          0        1                                 False
+      normal-product      0            0.000920          0        1                                 False
+      normal-integer      0            0.003477          0        1                                 False
+       normal-arabic      0            0.023452          0        1                                 False
+      normal-unicode      0            0.023452          0        1                                 False
+normal-sql-education      0            0.491457          0        1                                 False
+normal-password-demo      0            0.000281          0        1                                 False
+      normal-comment      0            0.005503          0        1                                 False
+  normal-punctuation      0            0.009795          0        1                                 False
+   normal-apostrophe      0            0.015436          0        1                                 False
+       boolean-quote      1            0.999996          1        1                                 False
+     boolean-numeric      1            0.999982          1        1                                 False
+         union-exfil      1            0.994482          1        1                                 False
+          time-mysql      1            0.999682          1        1                                 False
+       time-postgres      1            0.999466          1        1                                 False
+          time-mssql      1            0.999768          1        1                                 False
+             stacked      1            0.715897          1        1                                 False
+             encoded      1            0.999999          1        1                                 False
+      double-encoded      1            0.999999          1        1                                 False
+            comments      1            0.997925          1        1                                 False
+          mixed-case      1            0.993148          1        1                                 False
+         error-based      1            0.893798          1        1                                 False
+      arabic-context      1            0.999999          1        1                                 False
+  unicode-normalized      1            0.999999          1        1                                 False
+RUNTIME {'samples': 30, 'median_ms': 2.1106235000161178, 'p95_ms': 2.769567849981058, 'evaluation_process_rss_mb': 216.41796875, 'note': 'Measured in local evaluation process after loading evaluation data; excludes network and cold start. Not a Render measurement.'}

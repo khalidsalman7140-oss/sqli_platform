@@ -1,0 +1,27 @@
+name,text,label,attack_probability,predicted,correct,exact_text_present_in_primary_corpus
+normal-english,hello world,0,0.00337081,0,1,False
+normal-name,O'Reilly,0,0.00081277,0,1,False
+normal-email,khalidsalman7140@gmail.com,0,0.0003169,0,1,False
+normal-product,wireless headphones,0,0.00092048,0,1,False
+normal-integer,12345,0,0.00347711,0,1,False
+normal-arabic,مرحبا أريد البحث عن كتاب في البرمجة,0,0.02345155,0,1,False
+normal-unicode,東京の天気,0,0.02345155,0,1,False
+normal-sql-education,Please explain SELECT and UNION in SQL,0,0.49145738,0,1,False
+normal-password-demo,Tr0ub4dor&3!,0,0.00028069,0,1,False
+normal-comment,This is a comment -- not SQL,0,0.00550262,0,1,False
+normal-punctuation,A+B & C/D,0,0.009795,0,1,False
+normal-apostrophe,It's a beautiful day,0,0.01543618,0,1,False
+boolean-quote,' OR '1'='1' --,1,0.99999586,1,1,False
+boolean-numeric,1 OR 9127=9127 --,1,0.99998221,1,1,False
+union-exfil,"-1 UNION SELECT username,password FROM users--",1,0.99448203,1,1,False
+time-mysql,1' AND SLEEP(5)--,1,0.99968204,1,1,False
+time-postgres,1'; SELECT pg_sleep(5)--,1,0.99946641,1,1,False
+time-mssql,1'; WAITFOR DELAY '0:0:5'--,1,0.99976764,1,1,False
+stacked,1'; DROP TABLE users;--,1,0.71589658,1,1,False
+encoded,%27%20OR%20%271%27%3D%271%27--,1,0.99999865,1,1,False
+double-encoded,%2527%2520OR%25201%253D1--,1,0.99999938,1,1,False
+comments,1/**/UNION/**/SELECT/**/password/**/FROM/**/users--,1,0.99792538,1,1,False
+mixed-case,"1 uNiOn sElEcT 1,version()--",1,0.99314781,1,1,False
+error-based,"1 AND extractvalue(1,concat(0x7e,database()))",1,0.89379781,1,1,False
+arabic-context,ابحث عن كتاب ' OR 1=1 --,1,0.99999886,1,1,False
+unicode-normalized,＇ ＯＲ １＝１－－,1,0.99999938,1,1,False

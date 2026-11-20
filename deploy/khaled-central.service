@@ -1,0 +1,22 @@
+[Unit]
+Description=Khaled Sentinel control plane
+After=network-online.target
+[Service]
+Type=simple
+User=khaled-central
+Group=khaled-central
+WorkingDirectory=/opt/khaled-sentinel
+EnvironmentFile=/etc/khaled-sentinel/central.env
+Environment=PATH=/opt/khaled-sentinel/central-venv/bin:/usr/bin:/bin
+ExecStart=/bin/sh /opt/khaled-sentinel/start.sh
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+StateDirectory=khaled-central
+ReadWritePaths=/var/lib/khaled-central
+UMask=0077
+[Install]
+WantedBy=multi-user.target

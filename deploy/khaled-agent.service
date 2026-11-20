@@ -1,0 +1,24 @@
+[Unit]
+Description=Khaled SQLi monitoring gateway
+After=network-online.target
+Wants=network-online.target
+[Service]
+Type=simple
+User=khaled-sentinel
+Group=khaled-sentinel
+WorkingDirectory=/opt/khaled-sentinel
+EnvironmentFile=/etc/khaled-sentinel/agent.env
+Environment=PATH=/opt/khaled-sentinel/venv/bin:/usr/bin:/bin
+ExecStart=/bin/sh /opt/khaled-sentinel/deploy/start-agent.sh
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+StateDirectory=khaled-sentinel
+ReadWritePaths=/var/lib/khaled-sentinel
+UMask=0077
+[Install]
+WantedBy=multi-user.target

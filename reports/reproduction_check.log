@@ -1,0 +1,216 @@
+V3 labels {'valid': 19517, 'sqli': 11347}
+Features (33158, 68509) seconds 4.990224838256836
+{"name": "LogisticRegression_C1", "train_seconds": 1.298, "threshold": 0.5, "validation": {"n": 8757, "normal": 6138, "attack": 2619, "accuracy": 0.996459974877241, "precision": 0.9980754426481909, "recall": 0.9900725467735777, "f1": 0.994057887674909, "false_positive_rate": 0.0008145975887911372, "roc_auc": 0.9989080224456938, "brier": 0.00470366991480813, "tn": 6133, "fp": 5, "fn": 26, "tp": 2593}, "validation_at_0_5": {"n": 8757, "normal": 6138, "attack": 2619, "accuracy": 0.996459974877241, "precision": 0.9980754426481909, "recall": 0.9900725467735777, "f1": 0.994057887674909, "false_positive_rate": 0.0008145975887911372, "roc_auc": 0.9989080224456938, "brier": 0.00470366991480813, "tn": 6133, "fp": 5, "fn": 26, "tp": 2593}}
+{"name": "LogisticRegression_C4", "train_seconds": 1.724, "threshold": 0.475, "validation": {"n": 8757, "normal": 6138, "attack": 2619, "accuracy": 0.996802557953637, "precision": 0.9973128598848369, "recall": 0.9919816723940436, "f1": 0.9946401225114855, "false_positive_rate": 0.001140436624307592, "roc_auc": 0.9991464609762655, "brier": 0.003487832351157308, "tn": 6131, "fp": 7, "fn": 21, "tp": 2598}, "validation_at_0_5": {"n": 8757, "normal": 6138, "attack": 2619, "accuracy": 0.9966883635948384, "precision": 0.9973118279569892, "recall": 0.9915998472699503, "f1": 0.9944476354585488, "false_positive_rate": 0.001140436624307592, "roc_auc": 0.9991464609762655, "brier": 0.003487832351157308, "tn": 6131, "fp": 7, "fn": 22, "tp": 2597}}
+{"name": "ComplementNB", "train_seconds": 0.391, "threshold": 0.8, "validation": {"n": 8757, "normal": 6138, "attack": 2619, "accuracy": 0.9955464200068517, "precision": 0.9965357967667436, "recall": 0.9885452462772051, "f1": 0.99252443933295, "false_positive_rate": 0.001466275659824047, "roc_auc": 0.9990644724598832, "brier": 0.004144052871543476, "tn": 6129, "fp": 9, "fn": 30, "tp": 2589}, "validation_at_0_5": {"n": 8757, "normal": 6138, "attack": 2619, "accuracy": 0.9953180312892543, "precision": 0.992737003058104, "recall": 0.9915998472699503, "f1": 0.9921680993314231, "false_positive_rate": 0.0030954708374063213, "roc_auc": 0.9990644724598832, "brier": 0.004144052871543476, "tn": 6119, "fp": 19, "fn": 22, "tp": 2597}}
+{"name": "CalibratedLinearSVC", "train_seconds": 1.521, "threshold": 0.525, "validation": {"n": 8757, "normal": 6138, "attack": 2619, "accuracy": 0.9971451410300332, "precision": 0.9984627209838586, "recall": 0.9919816723940436, "f1": 0.9952116452786822, "false_positive_rate": 0.0006516780710329097, "roc_auc": 0.9992416373268459, "brier": 0.0029503107243200096, "tn": 6134, "fp": 4, "fn": 21, "tp": 2598}, "validation_at_0_5": {"n": 8757, "normal": 6138, "attack": 2619, "accuracy": 0.9969167523124358, "precision": 0.9976958525345622, "recall": 0.9919816723940436, "f1": 0.9948305571510626, "false_positive_rate": 0.0009775171065493646, "roc_auc": 0.9992416373268459, "brier": 0.0029503107243200096, "tn": 6132, "fp": 6, "fn": 21, "tp": 2598}}
+WINNER CalibratedLinearSVC TEST {'n': 4128, 'normal': 3435, 'attack': 693, 'accuracy': 0.9968507751937985, 'precision': 0.9871060171919771, 'recall': 0.9942279942279942, 'f1': 0.9906542056074766, 'false_positive_rate': 0.0026200873362445414, 'roc_auc': 0.9991136148341389, 'brier': 0.0024547330886366347, 'tn': 3426, 'fp': 9, 'fn': 4, 'tp': 689}
+EXTERNAL {
+  "n": 4000,
+  "normal": 2000,
+  "attack": 2000,
+  "accuracy": 0.754,
+  "precision": 0.99609375,
+  "recall": 0.51,
+  "f1": 0.6746031746031746,
+  "false_positive_rate": 0.002,
+  "roc_auc": 0.9406275,
+  "brier": 0.18817869755584893,
+  "tn": 1996,
+  "fp": 4,
+  "fn": 980,
+  "tp": 1020,
+  "dataset": "Superviz25-SQL",
+  "sampling": "Fixed byte-window convenience sample; NOT full dataset or uniform random rows",
+  "per_technique": {
+    "boolean": {
+      "n": 1093,
+      "recall": 0.5946935041171089,
+      "detected": 650
+    },
+    "error": {
+      "n": 132,
+      "recall": 0.15151515151515152,
+      "detected": 20
+    },
+    "inline": {
+      "n": 17,
+      "recall": 0.17647058823529413,
+      "detected": 3
+    },
+    "stacked": {
+      "n": 114,
+      "recall": 0.20175438596491227,
+      "detected": 23
+    },
+    "time": {
+      "n": 457,
+      "recall": 0.4179431072210066,
+      "detected": 191
+    },
+    "union": {
+      "n": 187,
+      "recall": 0.7112299465240641,
+      "detected": 133
+    }
+  },
+  "source_label_noise_warning": true,
+  "evaluation_input_column": "user_inputs",
+  "overlap_removed_before_inference": 590
+}
+STRESS                 name  label  attack_probability  predicted  correct  exact_text_present_in_primary_corpus
+      normal-english      0            0.003371          0        1                                 False
+         normal-name      0            0.000813          0        1                                 False
+        normal-email      0            0.000317          0        1                                 False
+      normal-product      0            0.000920          0        1                                 False
+      normal-integer      0            0.003477          0        1                                 False
+       normal-arabic      0            0.023452          0        1                                 False
+      normal-unicode      0            0.023452          0        1                                 False
+normal-sql-education      0            0.491457          0        1                                 False
+normal-password-demo      0            0.000281          0        1                                 False
+      normal-comment      0            0.005503          0        1                                 False
+  normal-punctuation      0            0.009795          0        1                                 False
+   normal-apostrophe      0            0.015436          0        1                                 False
+       boolean-quote      1            0.999996          1        1                                 False
+     boolean-numeric      1            0.999982          1        1                                 False
+         union-exfil      1            0.994482          1        1                                 False
+          time-mysql      1            0.999682          1        1                                 False
+       time-postgres      1            0.999466          1        1                                 False
+          time-mssql      1            0.999768          1        1                                 False
+             stacked      1            0.715897          1        1                                 False
+             encoded      1            0.999999          1        1                                 False
+      double-encoded      1            0.999999          1        1                                 False
+            comments      1            0.997925          1        1                                 False
+          mixed-case      1            0.993148          1        1                                 False
+         error-based      1            0.893798          1        1                                 False
+      arabic-context      1            0.999999          1        1                                 False
+  unicode-normalized      1            0.999999          1        1                                 False
+RUNTIME {'samples': 30, 'median_ms': 2.015647000007448, 'p95_ms': 2.5631830500856254, 'evaluation_process_rss_mb': 218.1796875, 'note': 'Measured in local evaluation process after loading evaluation data; excludes network and cold start. Not a Render measurement.'}
+{
+  "description": "Post-external-diagnostic experiment: augment each attack in primary training with train-only benign prefixes/suffixes. Original TF-IDF fitted on primary training only. Synthetic wrapper labels inherit attack label.",
+  "synthetic_wrappers": 8163,
+  "training_rows_with_augmentation": 41321,
+  "seconds": 1.808290719985962,
+  "threshold": 0.5499999999999999,
+  "validation": {
+    "n": 8757,
+    "normal": 6138,
+    "attack": 2619,
+    "accuracy": 0.9965741692360397,
+    "precision": 0.9973107952362659,
+    "recall": 0.9912180221458572,
+    "f1": 0.9942550746840291,
+    "false_positive_rate": 0.001140436624307592,
+    "roc_auc": 0.9965966056754219,
+    "brier": 0.004043566557900246,
+    "tn": 6131,
+    "fp": 7,
+    "fn": 23,
+    "tp": 2596
+  },
+  "baseline_validation": {
+    "n": 8757,
+    "normal": 6138,
+    "attack": 2619,
+    "accuracy": 0.9971451410300332,
+    "precision": 0.9984627209838586,
+    "recall": 0.9919816723940436,
+    "f1": 0.9952116452786822,
+    "false_positive_rate": 0.0006516780710329097,
+    "roc_auc": 0.9992416373268459,
+    "brier": 0.0029503107243200096,
+    "tn": 6134,
+    "fp": 4,
+    "fn": 21,
+    "tp": 2598
+  },
+  "validation_f1_improved": false,
+  "external_used_for_fitting": false,
+  "deployment": "Candidate frozen for a separate confirmatory sample. Exposed external diagnostic is development evidence, not an unbiased final benchmark.",
+  "exposed_external_diagnostic": {
+    "n": 4000,
+    "normal": 2000,
+    "attack": 2000,
+    "accuracy": 0.94075,
+    "precision": 0.9910863509749304,
+    "recall": 0.8895,
+    "f1": 0.9375494071146245,
+    "false_positive_rate": 0.008,
+    "roc_auc": 0.9861265000000001,
+    "brier": 0.043305103928076835,
+    "tn": 1984,
+    "fp": 16,
+    "fn": 221,
+    "tp": 1779
+  }
+}
+FINAL INTERNAL {
+  "n": 4128,
+  "normal": 3435,
+  "attack": 693,
+  "accuracy": 0.9963662790697675,
+  "precision": 0.9856733524355301,
+  "recall": 0.9927849927849928,
+  "f1": 0.9892163910855499,
+  "false_positive_rate": 0.002911208151382824,
+  "roc_auc": 0.9989670042071789,
+  "brier": 0.0035950330682458405,
+  "tn": 3425,
+  "fp": 10,
+  "fn": 5,
+  "tp": 688
+}
+FINAL CONFIRMATION {
+  "n": 4000,
+  "normal": 2000,
+  "attack": 2000,
+  "accuracy": 0.9285,
+  "precision": 0.9913990825688074,
+  "recall": 0.8645,
+  "f1": 0.9236111111111112,
+  "false_positive_rate": 0.0075,
+  "roc_auc": 0.9869315000000001,
+  "brier": 0.04895749934772012,
+  "tn": 1985,
+  "fp": 15,
+  "fn": 271,
+  "tp": 1729,
+  "dataset": "Superviz25-SQL fresh confirmation sample",
+  "sampling": "40 fixed new byte windows; not uniform row sampling; same source/schema as diagnostic, with zero normalized/template overlap to primary and diagnostic samples. Campaign or schema-level independence is NOT claimed.",
+  "per_technique": {
+    "boolean": {
+      "n": 1196,
+      "recall": 0.9038461538461539,
+      "detected": 1081
+    },
+    "error": {
+      "n": 186,
+      "recall": 0.967741935483871,
+      "detected": 180
+    },
+    "inline": {
+      "n": 8,
+      "recall": 0.375,
+      "detected": 3
+    },
+    "stacked": {
+      "n": 286,
+      "recall": 0.583916083916084,
+      "detected": 167
+    },
+    "time": {
+      "n": 43,
+      "recall": 0.7441860465116279,
+      "detected": 32
+    },
+    "union": {
+      "n": 281,
+      "recall": 0.9466192170818505,
+      "detected": 266
+    }
+  },
+  "evaluation_input_column": "user_inputs",
+  "source_label_noise_warning": true
+}
+FINAL STRESS {'warning': '26 manually written diagnostic examples, not a representative benchmark; exposed during development, not final holdout.', 'all': {'n': 26, 'normal': 12, 'attack': 14, 'accuracy': 0.9615384615384616, 'precision': 0.9333333333333333, 'recall': 1.0, 'f1': 0.9655172413793104, 'false_positive_rate': 0.08333333333333333, 'roc_auc': 0.994047619047619, 'brier': 0.03524134337271578, 'tn': 11, 'fp': 1, 'fn': 0, 'tp': 14}}
+Reproduction complete. Run tests, then restart the API. Historical external confirmation is not a new unseen dataset for you.

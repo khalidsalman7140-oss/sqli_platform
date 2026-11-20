@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: khaled-sentinel-central
+    runtime: python
+    plan: starter
+    buildCommand: pip install --no-cache-dir -r requirements-central.txt
+    startCommand: sh start.sh
+    healthCheckPath: /health
+    disk:
+      name: khaled-alerts
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: ADMIN_USER
+        value: khaled
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: CENTRAL_DB
+        value: /var/data/central.db
+      - key: RETENTION_DAYS
+        value: "30"

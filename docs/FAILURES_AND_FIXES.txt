@@ -1,0 +1,5 @@
+1. Nginx initial owned test could not create /var/lib/nginx/proxy: moved all temporary paths to the test directory. Subsequent real Nginx tests passed.
+2. First patched FastAPI/Starlette pair was incompatible: resolved to FastAPI 0.165.0 / Starlette 1.10.0; installed, pip check and runtime tests passed.
+3. Playwright wait_for_function string triggered CSP eval restriction after web patch: replaced with locator assertions. CSP was NOT weakened.
+4. Explicit SQLite connection lifetime cleanup added; all integration tests rerun.
+Final result: reports/integration/results.json; no claim of external Render deployment or actual systemd boot.

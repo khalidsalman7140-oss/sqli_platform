@@ -1,0 +1,100 @@
+{
+  "passed": 19,
+  "failed": 0,
+  "scope": "Local Linux / Python 3.12.3 / real Uvicorn + Chromium. Render and Google Colab were NOT remotely deployed or account-tested.",
+  "tests": [
+    {
+      "test": "cold startup",
+      "passed": true,
+      "ms": 1645.6713089999084,
+      "model": {
+        "status": "ok",
+        "model_loaded": true,
+        "model_version": "sqli-1.1.0",
+        "model_sha256": "fbf935eb6f7c022ebf7aeb9261c6a98280ed3cf096df1099401e72275230f81c"
+      }
+    },
+    {
+      "test": "real HTTP normal/attack",
+      "passed": true,
+      "normal_score": 0.00096775,
+      "attack_score": 0.99999986
+    },
+    {
+      "test": "external Python process API integration",
+      "passed": true
+    },
+    {
+      "test": "parameterized query prevention demo",
+      "passed": true,
+      "output": "Parameterized-query demonstration passed; attack-like text stayed data."
+    },
+    {
+      "test": "browser text inference Arabic",
+      "passed": true
+    },
+    {
+      "test": "browser JSON download",
+      "passed": true
+    },
+    {
+      "test": "English switch preserves result",
+      "passed": true
+    },
+    {
+      "test": "browser JSON string-value mode with explicit skipped numeric field",
+      "passed": true
+    },
+    {
+      "test": "browser handles validation failure",
+      "passed": true
+    },
+    {
+      "test": "browser form mode",
+      "passed": true
+    },
+    {
+      "test": "browser raw HTTP mode",
+      "passed": true
+    },
+    {
+      "test": "browser XSS-safe field rendering",
+      "passed": true
+    },
+    {
+      "test": "engineer profile original local image",
+      "passed": true
+    },
+    {
+      "test": "mobile 390px responsive inference",
+      "passed": true
+    },
+    {
+      "test": "mobile profile layout",
+      "passed": true
+    },
+    {
+      "test": "no browser JavaScript runtime errors",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "test": "20 real requests / 5 clients",
+      "passed": true,
+      "elapsed_ms": 105.28630199996769
+    },
+    {
+      "test": "measured local API resident memory",
+      "passed": true,
+      "rss_mb": 197.75390625,
+      "note": "Local Linux, one worker, not a Render measurement or guarantee."
+    },
+    {
+      "test": "real process restart loads same bundled model",
+      "passed": true,
+      "restart_ms": 1436.9921840000188,
+      "score_identical": true,
+      "hash_identical": true
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+[Fri Nov 20 12:26:00.915171 2026] [mpm_event:notice] [pid 3492:tid 139903440811904] AH00489: Apache/2.4.58 (Ubuntu) configured -- resuming normal operations
+[Fri Nov 20 12:26:00.915255 2026] [core:notice] [pid 3492:tid 139903440811904] AH00094: Command line: '/usr/sbin/apache2 -f /home/user/v3/runtime/integration/apache.conf -D FOREGROUND'
+[Fri Nov 20 12:26:39.157834 2026] [mpm_event:notice] [pid 3492:tid 139903440811904] AH00491: caught SIGTERM, shutting down

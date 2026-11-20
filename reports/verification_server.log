@@ -1,0 +1,93 @@
+INFO:     Started server process [722]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60764 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60776 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60782 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60786 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [722]
+INFO:     Started server process [1455]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49190 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49192 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49200 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49210 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49224 - "GET /static/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49236 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49236 - "GET /api/model HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49236 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49236 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1455]
+INFO:     Started server process [1710]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54654 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54658 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54668 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54678 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54682 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54682 - "GET /static/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54690 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54690 - "GET /api/model HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54690 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54690 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54690 - "POST /api/analyze HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:54690 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54690 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54690 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54690 - "GET /engineer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54682 - "GET /static/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54690 - "GET /static/engineer-original.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46130 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46130 - "GET /static/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46140 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46140 - "GET /api/model HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46140 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46140 - "GET /engineer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46130 - "GET /static/engineer-original.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46140 - "GET /static/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:46164 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46158 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46142 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46186 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46170 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46192 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46194 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46208 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46228 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46232 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46212 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46250 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46266 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46234 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46296 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46282 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46310 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46308 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46312 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46328 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1710]
+INFO:     Started server process [1791]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8010 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46454 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46466 - "POST /api/analyze HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1791]

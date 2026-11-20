@@ -1,0 +1,448 @@
+{
+  "model_version": "sqli-1.1.0",
+  "algorithm": "CalibratedLinearSVC + context augmentation",
+  "threshold": 0.55,
+  "sklearn_version": "1.6.1",
+  "features": "TF-IDF character 2–5 grams (50k cap) + word 1–2 grams (20k cap)",
+  "feature_count": 68509,
+  "probability_note": "Model-estimated class score, not a calibrated guarantee under distribution shift. SVC uses sigmoid calibration on training only.",
+  "selection": "Baseline family selected on primary validation; train-only context augmentation selected after exposed external diagnostic, accepting small primary-validation F1 reduction for improved robustness. Candidate frozen before fresh same-source external confirmation; no further tuning.",
+  "data_audit": {
+    "raw_sources": {
+      "SQLiV3": 30864,
+      "SQLiV2": 33761
+    },
+    "source_hashes": {
+      "SQLiV3.json": "ef4edc7b0a86e2037bbc79aff4992044327deca90454639c9dfefe8a2af98242",
+      "sqliv2.csv": "335744e645438127cbf69ba38d4fe96da1959ea0c7ab593a985ad05fbb147820"
+    },
+    "seed": 42,
+    "preprocessing": "nfkc-html-url2-v1",
+    "normalized_overlap_v2_v3": 18389,
+    "empty_rows": 1,
+    "conflicting_keys": 5,
+    "conflicting_rows": 22,
+    "duplicate_rows": 18555,
+    "clean_total": 46043,
+    "classes": {
+      "0": 34568,
+      "1": 11475
+    },
+    "groups": 37993,
+    "split": {
+      "train": {
+        "n": 33158,
+        "normal": 24995,
+        "attack": 8163,
+        "groups": 26328
+      },
+      "validation": {
+        "n": 8757,
+        "normal": 6138,
+        "attack": 2619,
+        "groups": 7754
+      },
+      "test": {
+        "n": 4128,
+        "normal": 3435,
+        "attack": 693,
+        "groups": 3911
+      }
+    },
+    "normalized_and_template_overlap_between_splits": 0
+  },
+  "candidates": [
+    {
+      "name": "LogisticRegression_C1",
+      "train_seconds": 1.579,
+      "threshold": 0.5,
+      "validation": {
+        "n": 8757,
+        "normal": 6138,
+        "attack": 2619,
+        "accuracy": 0.996459974877241,
+        "precision": 0.9980754426481909,
+        "recall": 0.9900725467735777,
+        "f1": 0.994057887674909,
+        "false_positive_rate": 0.0008145975887911372,
+        "roc_auc": 0.9989080224456938,
+        "brier": 0.00470366991480813,
+        "tn": 6133,
+        "fp": 5,
+        "fn": 26,
+        "tp": 2593
+      },
+      "validation_at_0_5": {
+        "n": 8757,
+        "normal": 6138,
+        "attack": 2619,
+        "accuracy": 0.996459974877241,
+        "precision": 0.9980754426481909,
+        "recall": 0.9900725467735777,
+        "f1": 0.994057887674909,
+        "false_positive_rate": 0.0008145975887911372,
+        "roc_auc": 0.9989080224456938,
+        "brier": 0.00470366991480813,
+        "tn": 6133,
+        "fp": 5,
+        "fn": 26,
+        "tp": 2593
+      }
+    },
+    {
+      "name": "LogisticRegression_C4",
+      "train_seconds": 1.576,
+      "threshold": 0.475,
+      "validation": {
+        "n": 8757,
+        "normal": 6138,
+        "attack": 2619,
+        "accuracy": 0.996802557953637,
+        "precision": 0.9973128598848369,
+        "recall": 0.9919816723940436,
+        "f1": 0.9946401225114855,
+        "false_positive_rate": 0.001140436624307592,
+        "roc_auc": 0.9991464609762655,
+        "brier": 0.003487832351157308,
+        "tn": 6131,
+        "fp": 7,
+        "fn": 21,
+        "tp": 2598
+      },
+      "validation_at_0_5": {
+        "n": 8757,
+        "normal": 6138,
+        "attack": 2619,
+        "accuracy": 0.9966883635948384,
+        "precision": 0.9973118279569892,
+        "recall": 0.9915998472699503,
+        "f1": 0.9944476354585488,
+        "false_positive_rate": 0.001140436624307592,
+        "roc_auc": 0.9991464609762655,
+        "brier": 0.003487832351157308,
+        "tn": 6131,
+        "fp": 7,
+        "fn": 22,
+        "tp": 2597
+      }
+    },
+    {
+      "name": "ComplementNB",
+      "train_seconds": 0.356,
+      "threshold": 0.8,
+      "validation": {
+        "n": 8757,
+        "normal": 6138,
+        "attack": 2619,
+        "accuracy": 0.9955464200068517,
+        "precision": 0.9965357967667436,
+        "recall": 0.9885452462772051,
+        "f1": 0.99252443933295,
+        "false_positive_rate": 0.001466275659824047,
+        "roc_auc": 0.9990644724598832,
+        "brier": 0.004144052871543476,
+        "tn": 6129,
+        "fp": 9,
+        "fn": 30,
+        "tp": 2589
+      },
+      "validation_at_0_5": {
+        "n": 8757,
+        "normal": 6138,
+        "attack": 2619,
+        "accuracy": 0.9953180312892543,
+        "precision": 0.992737003058104,
+        "recall": 0.9915998472699503,
+        "f1": 0.9921680993314231,
+        "false_positive_rate": 0.0030954708374063213,
+        "roc_auc": 0.9990644724598832,
+        "brier": 0.004144052871543476,
+        "tn": 6119,
+        "fp": 19,
+        "fn": 22,
+        "tp": 2597
+      }
+    },
+    {
+      "name": "CalibratedLinearSVC",
+      "train_seconds": 1.328,
+      "threshold": 0.525,
+      "validation": {
+        "n": 8757,
+        "normal": 6138,
+        "attack": 2619,
+        "accuracy": 0.9971451410300332,
+        "precision": 0.9984627209838586,
+        "recall": 0.9919816723940436,
+        "f1": 0.9952116452786822,
+        "false_positive_rate": 0.0006516780710329097,
+        "roc_auc": 0.9992416373268459,
+        "brier": 0.0029503107243200096,
+        "tn": 6134,
+        "fp": 4,
+        "fn": 21,
+        "tp": 2598
+      },
+      "validation_at_0_5": {
+        "n": 8757,
+        "normal": 6138,
+        "attack": 2619,
+        "accuracy": 0.9969167523124358,
+        "precision": 0.9976958525345622,
+        "recall": 0.9919816723940436,
+        "f1": 0.9948305571510626,
+        "false_positive_rate": 0.0009775171065493646,
+        "roc_auc": 0.9992416373268459,
+        "brier": 0.0029503107243200096,
+        "tn": 6132,
+        "fp": 6,
+        "fn": 21,
+        "tp": 2598
+      }
+    },
+    {
+      "name": "CalibratedLinearSVC + context augmentation",
+      "threshold": 0.55,
+      "train_seconds": 1.5736119747161865,
+      "validation": {
+        "n": 8757,
+        "normal": 6138,
+        "attack": 2619,
+        "accuracy": 0.9965741692360397,
+        "precision": 0.9973107952362659,
+        "recall": 0.9912180221458572,
+        "f1": 0.9942550746840291,
+        "false_positive_rate": 0.001140436624307592,
+        "roc_auc": 0.9965966056754219,
+        "brier": 0.004043566557900246,
+        "tn": 6131,
+        "fp": 7,
+        "fn": 23,
+        "tp": 2596
+      }
+    }
+  ],
+  "internal_test": {
+    "n": 4128,
+    "normal": 3435,
+    "attack": 693,
+    "accuracy": 0.9963662790697675,
+    "precision": 0.9856733524355301,
+    "recall": 0.9927849927849928,
+    "f1": 0.9892163910855499,
+    "false_positive_rate": 0.002911208151382824,
+    "roc_auc": 0.9989670042071789,
+    "brier": 0.0035950330682458405,
+    "tn": 3425,
+    "fp": 10,
+    "fn": 5,
+    "tp": 688
+  },
+  "external_test": {
+    "n": 4000,
+    "normal": 2000,
+    "attack": 2000,
+    "accuracy": 0.9285,
+    "precision": 0.9913990825688074,
+    "recall": 0.8645,
+    "f1": 0.9236111111111112,
+    "false_positive_rate": 0.0075,
+    "roc_auc": 0.9869315000000001,
+    "brier": 0.04895749934772012,
+    "tn": 1985,
+    "fp": 15,
+    "fn": 271,
+    "tp": 1729,
+    "dataset": "Superviz25-SQL fresh confirmation sample",
+    "sampling": "40 fixed new byte windows; not uniform row sampling; same source/schema as diagnostic, with zero normalized/template overlap to primary and diagnostic samples. Campaign or schema-level independence is NOT claimed.",
+    "per_technique": {
+      "boolean": {
+        "n": 1196,
+        "recall": 0.9038461538461539,
+        "detected": 1081
+      },
+      "error": {
+        "n": 186,
+        "recall": 0.967741935483871,
+        "detected": 180
+      },
+      "inline": {
+        "n": 8,
+        "recall": 0.375,
+        "detected": 3
+      },
+      "stacked": {
+        "n": 286,
+        "recall": 0.583916083916084,
+        "detected": 167
+      },
+      "time": {
+        "n": 43,
+        "recall": 0.7441860465116279,
+        "detected": 32
+      },
+      "union": {
+        "n": 281,
+        "recall": 0.9466192170818505,
+        "detected": 266
+      }
+    },
+    "evaluation_input_column": "user_inputs",
+    "source_label_noise_warning": true
+  },
+  "limitations": [
+    "Benchmark labels may be noisy; complete SQL and natural inputs are mixed.",
+    "Template regex is approximate; no guarantee all semantic near-duplicates removed.",
+    "Not an SQL parser, database execution sandbox, WAF or prevention system.",
+    "Arabic/novel languages and encoded/adversarial inputs can be out of distribution.",
+    "Cross-source evaluation does not establish compatibility with arbitrary real websites.",
+    "Final confirmation is a convenience sample from the same external schema as diagnostic; original data-source independence does not imply independent deployment sites.",
+    "Calibration CV is internal to training and not template-grouped; scores are not guaranteed calibrated, especially outside the corpus.",
+    "Synthetic training wrappers assume attack intent survives benign prefix/suffix context; these labels are inherited, not verified by database execution.",
+    "Single-character numeral strings can be false positives. Typed JSON numeric/bool/null values are excluded from this text model and explicitly disclosed, not classified as safe."
+  ],
+  "model_sha256": "fbf935eb6f7c022ebf7aeb9261c6a98280ed3cf096df1099401e72275230f81c",
+  "evaluation_date_utc": "2026-11-18",
+  "external_dataset_sha256": "c7d585b4f890300143ea8c55230d8e07f3c2f226abc78a41495dfa0d19c8f383",
+  "handcrafted_stress": {
+    "warning": "26 manually written diagnostic examples, not a representative benchmark; exposed during development, not final holdout.",
+    "all": {
+      "n": 26,
+      "normal": 12,
+      "attack": 14,
+      "accuracy": 0.9615384615384616,
+      "precision": 0.9333333333333333,
+      "recall": 1.0,
+      "f1": 0.9655172413793104,
+      "false_positive_rate": 0.08333333333333333,
+      "roc_auc": 0.994047619047619,
+      "brier": 0.03524134337271578,
+      "tn": 11,
+      "fp": 1,
+      "fn": 0,
+      "tp": 14
+    }
+  },
+  "local_benchmark": {
+    "api_process_rss_mb": 197.75390625,
+    "measurement": "Measured on local Linux after browser and bounded concurrency tests; not Render RAM or production capacity guarantee.",
+    "cold_start_ms": 1645.6713089999084
+  },
+  "development_history": {
+    "baseline_primary_internal": {
+      "n": 4128,
+      "normal": 3435,
+      "attack": 693,
+      "accuracy": 0.9968507751937985,
+      "precision": 0.9871060171919771,
+      "recall": 0.9942279942279942,
+      "f1": 0.9906542056074766,
+      "false_positive_rate": 0.0026200873362445414,
+      "roc_auc": 0.9991136148341389,
+      "brier": 0.0024547330886366347,
+      "tn": 3426,
+      "fp": 9,
+      "fn": 4,
+      "tp": 689
+    },
+    "baseline_external_diagnostic": {
+      "n": 4000,
+      "normal": 2000,
+      "attack": 2000,
+      "accuracy": 0.754,
+      "precision": 0.99609375,
+      "recall": 0.51,
+      "f1": 0.6746031746031746,
+      "false_positive_rate": 0.002,
+      "roc_auc": 0.9406275,
+      "brier": 0.18817869755584893,
+      "tn": 1996,
+      "fp": 4,
+      "fn": 980,
+      "tp": 1020,
+      "dataset": "Superviz25-SQL",
+      "sampling": "Fixed byte-window convenience sample; NOT full dataset or uniform random rows",
+      "per_technique": {
+        "boolean": {
+          "n": 1093,
+          "recall": 0.5946935041171089,
+          "detected": 650
+        },
+        "error": {
+          "n": 132,
+          "recall": 0.15151515151515152,
+          "detected": 20
+        },
+        "inline": {
+          "n": 17,
+          "recall": 0.17647058823529413,
+          "detected": 3
+        },
+        "stacked": {
+          "n": 114,
+          "recall": 0.20175438596491227,
+          "detected": 23
+        },
+        "time": {
+          "n": 457,
+          "recall": 0.4179431072210066,
+          "detected": 191
+        },
+        "union": {
+          "n": 187,
+          "recall": 0.7112299465240641,
+          "detected": 133
+        }
+      },
+      "source_label_noise_warning": true,
+      "evaluation_input_column": "user_inputs",
+      "overlap_removed_before_inference": 590
+    },
+    "augmented_external_diagnostic": {
+      "n": 4000,
+      "normal": 2000,
+      "attack": 2000,
+      "accuracy": 0.94075,
+      "precision": 0.9910863509749304,
+      "recall": 0.8895,
+      "f1": 0.9375494071146245,
+      "false_positive_rate": 0.008,
+      "roc_auc": 0.9861265000000001,
+      "brier": 0.043305103928076835,
+      "tn": 1984,
+      "fp": 16,
+      "fn": 221,
+      "tp": 1779
+    },
+    "augmented_validation": {
+      "n": 8757,
+      "normal": 6138,
+      "attack": 2619,
+      "accuracy": 0.9965741692360397,
+      "precision": 0.9973107952362659,
+      "recall": 0.9912180221458572,
+      "f1": 0.9942550746840291,
+      "false_positive_rate": 0.001140436624307592,
+      "roc_auc": 0.9965966056754219,
+      "brier": 0.004043566557900246,
+      "tn": 6131,
+      "fp": 7,
+      "fn": 23,
+      "tp": 2596
+    },
+    "important": "After baseline external failures, augmentation was developed; the original external sample is now development/diagnostic evidence. Fresh confirmation uses the same dataset, not a third source. No external rows used for fitting TF-IDF or classifier."
+  },
+  "augmented_training_rows": 41321,
+  "synthetic_context_wrappers": 8163,
+  "input_schema_note": "JSON string leaf values only; typed numbers/booleans/null are explicitly skipped, never declared safe. Plain text and form strings, including numeral strings, are model-scored.",
+  "known_short_text_failure": {
+    "text": "1",
+    "attack_probability": 0.99912824,
+    "note": "Known false positive from source-label bias; not a hard-coded normal exception. Very short input warning is shown."
+  },
+  "verification_summary": {
+    "unit_integration_tests_passed": 66,
+    "e2e_checks_passed": 19,
+    "scope": "Local Linux / Python 3.12.3 / real Uvicorn + Chromium. Render and Google Colab were NOT remotely deployed or account-tested."
+  }
+}

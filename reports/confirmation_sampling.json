@@ -1,0 +1,386 @@
+{
+  "record": "https://zenodo.org/records/17086037",
+  "license": "MIT",
+  "sampling": "40 new fixed 256KiB byte windows; not uniform row sampling. Chosen before robust-candidate inference. Excludes normalized/template overlaps with entire primary corpus and earlier external diagnostic sample. Same external source and database schema, NOT a new website.",
+  "windows": [
+    {
+      "window": 0,
+      "start": 1053264,
+      "end": 1315407,
+      "bytes": 262144,
+      "sha256": "f3bf8b0198b6baddbfc83c355571c884571543280526173307d371fbd6cb9107",
+      "valid_rows": 621,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 1,
+      "start": 3159792,
+      "end": 3421935,
+      "bytes": 262144,
+      "sha256": "3c553b4f9de7a3be7d8ec32cc2e57117b1928ce92b7c12f15c9150410f11c0f0",
+      "valid_rows": 710,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 2,
+      "start": 5266321,
+      "end": 5528464,
+      "bytes": 262144,
+      "sha256": "713e1dae701e7f620555a26b595a0d536ffbf339a027de57732d3b82a7b90ce5",
+      "valid_rows": 502,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 3,
+      "start": 7372849,
+      "end": 7634992,
+      "bytes": 262144,
+      "sha256": "c41f77f147ac22779ac23a8fd3ae531a6ea18392a49438da76ccc32eaa114f0b",
+      "valid_rows": 637,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 4,
+      "start": 9479377,
+      "end": 9741520,
+      "bytes": 262144,
+      "sha256": "652d63feafeedbeff1db121bd38b1c4f4cae9f6a600a66f0ea791392cdf17ffe",
+      "valid_rows": 470,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 5,
+      "start": 11585906,
+      "end": 11848049,
+      "bytes": 262144,
+      "sha256": "c780eeaa1b19a4c7cf05923f131ade7cf0174dcff627676b12cc924696c68b96",
+      "valid_rows": 418,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 6,
+      "start": 13692434,
+      "end": 13954577,
+      "bytes": 262144,
+      "sha256": "43517305d15f6629d1b3b3ac6f41eb44811680689518dc5db4568ee9e1c05537",
+      "valid_rows": 569,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 7,
+      "start": 17905491,
+      "end": 18167634,
+      "bytes": 262144,
+      "sha256": "9b2ec0d17b24d7c2fb645ea220e7ff4e74bd649fe871e3aa7abbabe55f37bd59",
+      "valid_rows": 363,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 8,
+      "start": 22118548,
+      "end": 22380691,
+      "bytes": 262144,
+      "sha256": "6d6df0ffbc4a90d7215abf0c8811292af7cf2823672afba6fb254d1fcba7079a",
+      "valid_rows": 712,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 9,
+      "start": 24225076,
+      "end": 24487219,
+      "bytes": 262144,
+      "sha256": "f37e344b1468ee9eff4ecf449a8013bd396b5a86b5e3c41dd1fd893eb6eafc0c",
+      "valid_rows": 682,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 10,
+      "start": 28438133,
+      "end": 28700276,
+      "bytes": 262144,
+      "sha256": "73d520b0f04aea261f04ed139bb2ec2aa406277f9b0eede099dbd5ef92f971de",
+      "valid_rows": 365,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 11,
+      "start": 30544661,
+      "end": 30806804,
+      "bytes": 262144,
+      "sha256": "dd4bf4816d0d6b4be056bd9c4280bde9204122de1faacf46d8fa4fbebd30f8bd",
+      "valid_rows": 529,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 12,
+      "start": 32651190,
+      "end": 32913333,
+      "bytes": 262144,
+      "sha256": "c9c3a0e63e88fbc00d63d20c64347edef010996cfdc72a27c57a383c1eb1f6f3",
+      "valid_rows": 452,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 13,
+      "start": 34757718,
+      "end": 35019861,
+      "bytes": 262144,
+      "sha256": "9a9f71674b384f8be2546a377a8763ed57d5890e4f778da8d1c7c5b888806caa",
+      "valid_rows": 433,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 14,
+      "start": 38970775,
+      "end": 39232918,
+      "bytes": 262144,
+      "sha256": "c86e90314d7eccad6f6f3cd568dc022ef4ed41050cd4c431249986bca283d290",
+      "valid_rows": 649,
+      "malformed_or_partial_records": 1
+    },
+    {
+      "window": 15,
+      "start": 41077303,
+      "end": 41339446,
+      "bytes": 262144,
+      "sha256": "56b6b82001e60972eed9277a0e133e2b2568f806793df504e64c2b30e4799cc3",
+      "valid_rows": 673,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 16,
+      "start": 43183832,
+      "end": 43445975,
+      "bytes": 262144,
+      "sha256": "174a087b75563963e568543ce0094aadf48f8a0594b7f96f291869d1882dcc2c",
+      "valid_rows": 739,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 17,
+      "start": 45290360,
+      "end": 45552503,
+      "bytes": 262144,
+      "sha256": "0257be3e8ae6d322c213ce36e104998b796d292fdc43c9eefa8004844cf73f3a",
+      "valid_rows": 354,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 18,
+      "start": 49503417,
+      "end": 49765560,
+      "bytes": 262144,
+      "sha256": "a030741b988fd4557dd8971bdd03903a6bbd3364acb56726332801871439d86f",
+      "valid_rows": 24,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 19,
+      "start": 51609945,
+      "end": 51872088,
+      "bytes": 262144,
+      "sha256": "c28d5187eb8a4e4fb468fa0f4b9ab0b3adb977c9841114f261810687ad6cb915",
+      "valid_rows": 24,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 20,
+      "start": 78994815,
+      "end": 79256958,
+      "bytes": 262144,
+      "sha256": "e0a453bd6f02d5efa7db3f4af18dc19afcecd55173ea523852baf70d807c5bdc",
+      "valid_rows": 24,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 21,
+      "start": 131658025,
+      "end": 131920168,
+      "bytes": 262144,
+      "sha256": "1040870f0abdb067ff16ffbc6796aaf3253dd9e67e6502875c37795bbc12a4b5",
+      "valid_rows": 359,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 22,
+      "start": 184321235,
+      "end": 184583378,
+      "bytes": 262144,
+      "sha256": "942ca5dbf723245af03c654b61a54f30fc112d325372e21a663191900f4a7acb",
+      "valid_rows": 722,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 23,
+      "start": 236984445,
+      "end": 237246588,
+      "bytes": 262144,
+      "sha256": "64199e7a74ad0adadaac7f048d1d7ddee866f0a11500cdd8bcb04a1ec2b7598b",
+      "valid_rows": 250,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 24,
+      "start": 289647656,
+      "end": 289909799,
+      "bytes": 262144,
+      "sha256": "c7e0fb63ce210c58eb278f65e3afda9ecdc4153e8a14b478b92bbd98154cefd8",
+      "valid_rows": 1128,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 25,
+      "start": 342310866,
+      "end": 342573009,
+      "bytes": 262144,
+      "sha256": "500afb5d92fcd42d1a880cabee45da392b713db868a1541dae0a3614b998b993",
+      "valid_rows": 1109,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 26,
+      "start": 394974076,
+      "end": 395236219,
+      "bytes": 262144,
+      "sha256": "d49b75e0b6a9d0a6ab39aae2561523d270a9a6433a0277ab5404bc286d60e5a5",
+      "valid_rows": 1137,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 27,
+      "start": 447637286,
+      "end": 447899429,
+      "bytes": 262144,
+      "sha256": "3e91970aaec2fa54a9b677ff7b9e703ee3278800dfdf4a03b0d41136a60c5233",
+      "valid_rows": 1125,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 28,
+      "start": 500300496,
+      "end": 500562639,
+      "bytes": 262144,
+      "sha256": "2b7767161e0e14673feee0409d5bf850e2a50d5594b13994b87e1657ba3ca1c5",
+      "valid_rows": 1117,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 29,
+      "start": 552963707,
+      "end": 553225850,
+      "bytes": 262144,
+      "sha256": "c1e4242f1c778d0a104bc88856871df9adf9432c5218d3f3cfa9fde52b347f7d",
+      "valid_rows": 1135,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 30,
+      "start": 605626917,
+      "end": 605889060,
+      "bytes": 262144,
+      "sha256": "030f7c53192989e29d4f8597adeca054a0964ca0dd4d7893174fbdcf5bf97cdc",
+      "valid_rows": 1099,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 31,
+      "start": 658290127,
+      "end": 658552270,
+      "bytes": 262144,
+      "sha256": "faba99cdc1befb841fcbc21d567b04f2b0342cfbdd538ede1a5647225f24278b",
+      "valid_rows": 1152,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 32,
+      "start": 710953337,
+      "end": 711215480,
+      "bytes": 262144,
+      "sha256": "a646added119f1c494a6d68f947ebe1769152635b82fc5a17acea9c2230ff21f",
+      "valid_rows": 1116,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 33,
+      "start": 763616547,
+      "end": 763878690,
+      "bytes": 262144,
+      "sha256": "49384c898d7373c21b1aa2e383eea68561ceeb4d3345cbf16a173520e2406abc",
+      "valid_rows": 1144,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 34,
+      "start": 816279758,
+      "end": 816541901,
+      "bytes": 262144,
+      "sha256": "061d749c9506824799a0d24a9001dd03457221442c5d699a5a13ae7bdcb3df27",
+      "valid_rows": 1112,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 35,
+      "start": 868942968,
+      "end": 869205111,
+      "bytes": 262144,
+      "sha256": "738a6bbe126f574260777d55882123d99230f18623242102e7236c8efc6f4ab5",
+      "valid_rows": 1120,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 36,
+      "start": 921606178,
+      "end": 921868321,
+      "bytes": 262144,
+      "sha256": "092dcea5bde08b7e2ddfeb1067c69e812ef60e5d258574fa3e1e68002e9dc474",
+      "valid_rows": 1142,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 37,
+      "start": 974269388,
+      "end": 974531531,
+      "bytes": 262144,
+      "sha256": "e4917ec700c2d3e27441a2797bbfb3df471ef9486652553c019a6cd70ca56662",
+      "valid_rows": 1166,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 38,
+      "start": 1005867314,
+      "end": 1006129457,
+      "bytes": 262144,
+      "sha256": "753b97862f112e0f74fe42378407f13c91e603982372087e1cd130f5ee605e6e",
+      "valid_rows": 1080,
+      "malformed_or_partial_records": 0
+    },
+    {
+      "window": 39,
+      "start": 1037465240,
+      "end": 1037727383,
+      "bytes": 262144,
+      "sha256": "9eeddc86ec4decfd8702d807e83d5ff20002b80c568fb5dcc81ae3458d808b4d",
+      "valid_rows": 1144,
+      "malformed_or_partial_records": 0
+    }
+  ],
+  "parsed_rows": 29307,
+  "contradictory_keys": 0,
+  "overlap_excluded": 2922,
+  "selected_rows": 4000,
+  "selected_classes": {
+    "0": 2000,
+    "1": 2000
+  },
+  "techniques": {
+    "": 2000,
+    "boolean": 1196,
+    "stacked": 286,
+    "union": 281,
+    "error": 186,
+    "time": 43,
+    "inline": 8
+  },
+  "query_template_ids_shared_with_diagnostic": 49,
+  "attack_campaign_ids_shared_with_diagnostic": 11
+}

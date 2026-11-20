@@ -1,0 +1,336 @@
+{
+  "run_at_utc": "2026-11-20T12:26:47.390512+00:00",
+  "platform": "linux",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "passed": 60,
+  "failed": 0,
+  "completed": true,
+  "error": null,
+  "checks": [
+    {
+      "name": "Central startup: real HTTPS with verified certificate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unauthenticated dashboard data rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Owner login creates HttpOnly Secure SameSite session",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No seeded alerts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSRF write without token rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Per-site token provisioned once and not listed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Invalid agent bearer rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Real website login succeeds through gateway",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Ordinary search actually analyzed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Normal login and search produce no alerts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Direct: real form login normal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Direct: injected login reaches parameterized backend but fails login",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Direct: UNION real HTTP classified by ML and delivered over TLS",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Nginx: real form login normal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Nginx: injected login reaches parameterized backend but fails login",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Nginx: UNION real HTTP classified by ML and delivered over TLS",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Apache: real form login normal",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Apache: injected login reaches parameterized backend but fails login",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Apache: UNION real HTTP classified by ML and delivered over TLS",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Nginx: socket source wins spoofed XFF and Forwarded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Apache: socket source wins spoofed XFF and Forwarded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "DirectUntrusted: socket source wins spoofed XFF and Forwarded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON input model inference and alert field source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Encoded SQLi detected with unchanged normalizer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unregistered path masked before leaving site",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "API does not include raw secrets or personal path",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "All event inputs withheld at source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Idempotent API delivery does not duplicate alerts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Agent cannot override authenticated site identity",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Agent-only credential rejected by owner endpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Malformed JSON forwarded without false detection",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Large body passes unchanged with explicit inspection gap",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Chunked large request streams unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Sensitive-only inputs excluded, not declared safe",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Multipart passes but is explicitly outside model coverage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unsupported WebSocket upgrade explicitly rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unsupported or normal requests create no invented alerts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Investigation status persisted and audited",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Dashboard pause actually changes gateway behavior without blocking",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Paused configuration survives agent process restart",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Dashboard resume restores real inference",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser receives true alert update without page reload",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Browser action updates API state",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Owner original photo loaded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Phone layout has no horizontal page overflow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Dashboard browser has no JavaScript errors",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Assistant retrieves real ML events in Arabic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Private founder portrait cannot be read without session",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Central outage does not stop monitored application",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Detection during outage stored in durable local outbox",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Central and agent restart preserves alerts and drains outbox",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Recovered delivery acknowledged and removed from outbox",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Origin outage returns honest 502",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Actual origin failure stored as operational event",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Rotate creates new different token",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Old agent token revoked immediately",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Persistent central events never contain test secrets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Session tokens not stored in plaintext",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Report export includes real events",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Logout invalidates owner session",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "observations": [
+    {
+      "transport": "Direct",
+      "alerts": 2,
+      "source_ip": "127.0.0.1",
+      "model_version": "sqli-1.1.0",
+      "score": 0.99000896
+    },
+    {
+      "transport": "Nginx",
+      "alerts": 2,
+      "source_ip": "127.0.0.1",
+      "model_version": "sqli-1.1.0",
+      "score": 0.99000896
+    },
+    {
+      "transport": "Apache",
+      "alerts": 2,
+      "source_ip": "127.0.0.1",
+      "model_version": "sqli-1.1.0",
+      "score": 0.99000896
+    }
+  ],
+  "model_sha256": "fbf935eb6f7c022ebf7aeb9261c6a98280ed3cf096df1099401e72275230f81c",
+  "scope": "Owned loopback Linux HTTP fixtures with real Nginx, Apache, TLS central and Chromium. Not deployed to Render or an external production website."
+}

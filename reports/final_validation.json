@@ -1,0 +1,11 @@
+{
+  "augmentation_overlap_with_held_primary": 0,
+  "colab_notebook_code_cells_syntax_valid": true,
+  "colab_account_execution_tested": false,
+  "clean_venv_runtime_install_and_http_inference_passed": true,
+  "reproduction_all_training_stages_passed": true,
+  "reproduced_metrics_identical": true,
+  "remote_render_deployment_tested": false,
+  "docker_build_tested": false,
+  "pdfs_generated": true
+}
